@@ -8,7 +8,7 @@ import gsap from 'gsap'
 import { pushEvent } from '@/lib/dataLayer'
 
 export const WA_LINK =
-  'https://wa.me/971507528009?text=Hi%2C%20I%20just%20submitted%20my%20details%20and%20would%20like%20to%20know%20more%20about%20your%20trading%20programs.'
+  'https://wa.me/971542790272?text=Hi%2C%20I%20just%20submitted%20my%20details%20and%20would%20like%20to%20know%20more%20about%20your%20trading%20programs.'
 
 const REDIRECT_SECS   = 5
 const CONFETTI_COLORS = ['#0f0e0c', '#d4af37', '#c8c4be', '#e8e4df', '#8a7a70', '#6b8f71']
