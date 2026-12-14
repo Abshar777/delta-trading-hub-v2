@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 import { FaPhoneAlt } from 'react-icons/fa'
 import { pushEvent } from '@/lib/dataLayer'
 
-const DEFAULT_PHONE = '+971507528009'
+const DEFAULT_PHONE = '+971542790272'
 
 export default function CallButton({ phone = DEFAULT_PHONE }: { phone?: string }) {
   /* label pokes out periodically to nudge the visitor to call */
@@ -16,7 +16,7 @@ export default function CallButton({ phone = DEFAULT_PHONE }: { phone?: string }
       window.setTimeout(() => setPoke(false), 2800)
     }
     const first = window.setTimeout(show, 3000)      // first nudge shortly after load
-    const loop  = window.setInterval(show, 9000)     // then every ~9s
+    const loop = window.setInterval(show, 9000)     // then every ~9s
     return () => { window.clearTimeout(first); window.clearInterval(loop) }
   }, [])
 

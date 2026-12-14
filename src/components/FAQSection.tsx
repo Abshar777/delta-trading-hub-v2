@@ -26,7 +26,7 @@ const FAQS = [
   },
   {
     q: 'What is the fee for the forex trading course in Dubai?',
-    a: 'Course fees vary depending on the program and format chosen. We offer flexible payment options and instalment plans. To get the most accurate and up-to-date pricing, book a free consultation session with one of our advisors — they\'ll help you find the best program for your budget and goals. Call us at +971 50 752 8009 or fill in the form above.',
+    a: 'Course fees vary depending on the program and format chosen. We offer flexible payment options and instalment plans. To get the most accurate and up-to-date pricing, book a free consultation session with one of our advisors — they\'ll help you find the best program for your budget and goals. Call us at +971 542790272 or fill in the form above.',
   },
   {
     q: 'Is forex trading legal in Dubai, UAE?',
@@ -39,14 +39,14 @@ export default function FAQSection() {
   const trigger = () => window.dispatchEvent(new Event(POPUP_EVENT))
 
   /* ── refs ── */
-  const sectionRef  = useRef<HTMLElement>(null)
-  const eyebrowRef  = useRef<HTMLParagraphElement>(null)
-  const hLine1Ref   = useRef<HTMLSpanElement>(null)
-  const hLine2Ref   = useRef<HTMLSpanElement>(null)
-  const descRef     = useRef<HTMLParagraphElement>(null)
-  const ctaBtnRef   = useRef<HTMLButtonElement>(null)
-  const dividerRef  = useRef<HTMLDivElement>(null)
-  const faqListRef  = useRef<HTMLDivElement>(null)
+  const sectionRef = useRef<HTMLElement>(null)
+  const eyebrowRef = useRef<HTMLParagraphElement>(null)
+  const hLine1Ref = useRef<HTMLSpanElement>(null)
+  const hLine2Ref = useRef<HTMLSpanElement>(null)
+  const descRef = useRef<HTMLParagraphElement>(null)
+  const ctaBtnRef = useRef<HTMLButtonElement>(null)
+  const dividerRef = useRef<HTMLDivElement>(null)
+  const faqListRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
     const ctx = gsap.context(() => {

@@ -91,8 +91,8 @@ export default function Footer() {
                 Al Qusais, near Al Qusais Health Centre,
                 Dubai
               </p>
-              <a href="tel:+971507528009" className="text-[13px] text-white/35 hover:text-white/60 transition-colors tracking-[0.003em]">
-                +971 50 752 8009
+              <a href="tel:+971542790272" className="text-[13px] text-white/35 hover:text-white/60 transition-colors tracking-[0.003em]">
+                +971 542790272
               </a>
               <a href="mailto:info@deltainstitutions.com" className="text-[13px] text-white/35 hover:text-white/60 transition-colors tracking-[0.003em]">
                 info@deltainstitutions.com

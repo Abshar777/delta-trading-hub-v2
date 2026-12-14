@@ -275,8 +275,8 @@ export default function CTASection() {
                   Al Qusais, near Al Qusais Health Centre,
                   Dubai
                 </p>
-                <a href="tel:+971507528009" className="text-[12.5px] text-black/35 hover:text-black/60 transition-colors">
-                  +971 50 752 8009
+                <a href="tel:+971542790272" className="text-[12.5px] text-black/35 hover:text-black/60 transition-colors">
+                  +971 542790272
                 </a>
                 <a href="mailto:info@deltainstitutions.com" className="text-[12.5px] text-black/35 hover:text-black/60 transition-colors">
                   info@deltainstitutions.com
